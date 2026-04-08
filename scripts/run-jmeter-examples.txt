@@ -1,0 +1,19 @@
+# Example JMeter CLI commands
+
+# Login Load Test
+jmeter -n -t jmeter/login-load-test.jmx -l results/login-results.jtl -e -o results/login-dashboard
+
+# Dashboard / Authenticated Read Test
+jmeter -n -t jmeter/dashboard-load-test.jmx -l results/dashboard-results.jtl -e -o results/dashboard-html
+
+# Search / Inquiry Test
+jmeter -n -t jmeter/search-load-test.jmx -l results/search-results.jtl -e -o results/search-html
+
+# Batch / Queue Update Test
+jmeter -n -t jmeter/create-update-load-test.jmx -l results/create-update-results.jtl -e -o results/create-update-html
+
+# Export / Reconciliation Style Test
+jmeter -n -t jmeter/report-export-test.jmx -l results/report-results.jtl -e -o results/report-html
+
+# End-to-End Mixed Workflow Test
+jmeter -n -t jmeter/end-to-end-mixed-workflow.jmx -l results/mixed-results.jtl -e -o results/mixed-html
